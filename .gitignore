@@ -1,0 +1,9 @@
+# Pastas de arquivos compilados pelo NetBeans
+/build/
+/dist/
+
+# Pasta de cache e configurações privadas do NetBeans
+/nbproject/private/
+
+# Arquivos de configuração específicos do usuário
+nb-configuration.xml
